@@ -1,0 +1,6 @@
+{
+  "name": "ASIL | آصيل",
+  "description": "ASIL (آصيل) — Minimalist Egyptian luxury streetwear. Heavyweight 460 GSM crewneck sweatshirts in four signature shades with interactive 3D inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
